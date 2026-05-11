@@ -1,0 +1,100 @@
+.lifecycle-page {
+  width: min(960px, calc(100% - 1.5rem));
+  margin: 0 auto;
+  padding: 24px 0 36px;
+  display: grid;
+  gap: 18px;
+}
+
+.lifecycle-page__hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(240px, 0.8fr);
+  gap: 14px;
+}
+
+.lifecycle-page__hero-copy,
+.lifecycle-page__hero-rail {
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  box-shadow: 0 18px 48px var(--shadow);
+}
+
+.lifecycle-page__hero-copy {
+  display: grid;
+  gap: 12px;
+  padding: 24px;
+  color: var(--ink);
+  background: linear-gradient(180deg, rgba(12, 24, 44, 0.96) 0%, rgba(8, 17, 31, 0.98) 100%);
+}
+
+.lifecycle-page__eyebrow {
+  color: var(--chartreuse);
+  font-size: 0.76rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+
+.lifecycle-page__hero-copy h1 {
+  max-width: 13ch;
+  color: var(--ink);
+  font-family: 'Palatino Linotype', 'Book Antiqua', serif;
+  font-size: clamp(2.2rem, 4.4vw, 3.8rem);
+  line-height: 0.98;
+}
+
+.lifecycle-page__hero-copy p:last-child {
+  max-width: 48ch;
+  color: rgba(239, 247, 255, 0.84);
+  line-height: 1.6;
+}
+
+.lifecycle-page__hero-rail {
+  display: grid;
+  gap: 10px;
+  padding: 20px;
+  color: var(--ink);
+  align-content: center;
+  background: linear-gradient(180deg, rgba(16, 32, 58, 0.9) 0%, rgba(8, 17, 31, 0.97) 100%);
+}
+
+.lifecycle-page__hero-rail article {
+  display: grid;
+  gap: 6px;
+  padding: 14px 16px;
+  border-radius: 18px;
+  border: 1px solid rgba(151, 196, 234, 0.12);
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.lifecycle-page__hero-rail span {
+  color: var(--ink-soft);
+  font-size: 0.72rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.lifecycle-page__hero-rail strong {
+  color: var(--ink);
+  font-size: 0.96rem;
+  line-height: 1.4;
+}
+
+@media (max-width: 980px) {
+  .lifecycle-page__hero {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .lifecycle-page {
+    width: min(100%, calc(100% - 1rem));
+    padding: 18px 0 28px;
+    gap: 16px;
+  }
+
+  .lifecycle-page__hero-copy,
+  .lifecycle-page__hero-rail {
+    border-radius: 20px;
+    padding: 18px;
+  }
+}
